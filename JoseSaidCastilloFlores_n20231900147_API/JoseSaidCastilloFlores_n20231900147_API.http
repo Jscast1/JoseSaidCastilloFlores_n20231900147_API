@@ -1,0 +1,6 @@
+@JoseSaidCastilloFlores_n20231900147_API_HostAddress = http://localhost:5223
+
+GET {{JoseSaidCastilloFlores_n20231900147_API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
